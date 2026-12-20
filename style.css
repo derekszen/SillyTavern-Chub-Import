@@ -1,0 +1,73 @@
+#chub-port {
+    --port-mint: #9cdad1;
+    color: #eee9e2;
+    background: #151927;
+    width: min(610px, 94vw);
+    max-height: 92dvh;
+    border: 1px solid #46536d;
+    border-radius: 16px;
+    padding: 20px;
+    margin: auto;
+    text-align: left;
+    overflow: auto;
+    box-shadow: 0 15px 60px #04091677;
+}
+#chub-port::backdrop { background: #070813aa; }
+#chub-port header, #chub-port footer, #chub-port .port-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+#chub-port h2 { margin: 0; font-size: 1.35em; }
+#chub-port p { color: #bdc7d9; margin: 10px 0 14px; font-size: .91em; line-height: 1.4; }
+#chub-port button {
+    background: #283248;
+    color: inherit;
+    padding: 7px 13px;
+    font: inherit;
+    font-size: .92em;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#chub-port button:hover, #chub-port button:focus-visible { border-color: var(--port-mint); }
+#chub-port button:disabled { opacity: .48; cursor: default; }
+#chub-port button[data-save] { color: #102125; background: var(--port-mint); font-weight: 600; }
+#chub-port input[hidden] { display: none; }
+#chub-port .port-drop {
+    text-align: center;
+    border: 1px dashed #658e9a;
+    background: #192432;
+    padding: 17px 8px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+#chub-port.port-over .port-drop { background: #25454c; border-color: var(--port-mint); }
+#chub-port .port-drop strong { display: block; color: var(--port-mint); margin: 0 0 10px; }
+#chub-port textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 7px 0;
+    border: 1px solid #394560;
+    border-radius: 8px;
+    background: #101421;
+    color: inherit;
+    resize: vertical;
+    font: inherit;
+    font-size: .9em;
+}
+#chub-port section { max-height: 29dvh; overflow: auto; }
+#chub-port .port-row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 9px;
+    padding: 9px 0;
+    border-top: 1px solid #30394f;
+    overflow-wrap: anywhere;
+}
+#chub-port small { color: #bdc7d9; text-align: right; }
+#chub-port .port-result { color: var(--port-mint); }
+#chub-port .port-error { color: #ffb58e; }
+#chub-port footer { margin-top: 12px; }
